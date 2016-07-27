@@ -5,7 +5,7 @@ TastyToast helps the user to get rid of his basic Toasts by characterising the t
 
 It will give access an user to make their own custom toasts by picking up any image and colour of their choice.
 
-_success_ , _info_ , _warning_ and _Error_ toasts are already implemented _Default_ is going to be implemented soon.
+_success_ , _info_  ,_warning_ , _Error_ and _Default_ toasts are already implemented and feature two is going to be implemented soon.
 
 
 
